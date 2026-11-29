@@ -73,7 +73,7 @@ export function VideoPlayer({
         </div>
         <div className="mt-4 flex items-baseline justify-between gap-4">
           <div>
-            <p className="kicker text-teal">{project.kicker}</p>
+            <p className="kicker text-silver">{project.kicker}</p>
             <h3 className="font-display text-2xl italic text-bone">{project.title}</h3>
           </div>
           <span className="shrink-0 text-xs text-mute">{project.runtime}</span>

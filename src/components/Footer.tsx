@@ -10,7 +10,7 @@ export function Footer() {
           <div>
             <Link to="/" className="flex items-center gap-2">
               <span className="font-display text-3xl italic text-bone">{site.name}</span>
-              <span className="h-1.5 w-1.5 rounded-full bg-teal" />
+              <span className="h-1.5 w-1.5 rounded-full bg-silver" />
             </Link>
             <p className="mt-3 max-w-xs text-sm text-mute">{site.tagline} — {site.location}.</p>
           </div>

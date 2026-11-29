@@ -51,8 +51,8 @@ export function Home() {
       {/* ============================= HERO ============================= */}
       <section className="relative flex min-h-[100dvh] items-center overflow-hidden px-5 pb-16 pt-28 sm:px-8">
         <div className="pointer-events-none absolute inset-0">
-          <div className="float-slow absolute -left-1/4 top-0 h-[60vh] w-[60vh] rounded-full bg-[radial-gradient(circle,rgba(42,168,157,0.10),transparent_70%)]" />
-          <div className="absolute right-0 top-1/3 h-[50vh] w-[50vh] rounded-full bg-[radial-gradient(circle,rgba(193,74,60,0.08),transparent_70%)]" />
+          <div className="float-slow absolute -left-1/4 top-0 h-[60vh] w-[60vh] rounded-full bg-[radial-gradient(circle,rgba(226,226,226,0.05),transparent_70%)]" />
+          <div className="absolute right-0 top-1/3 h-[50vh] w-[50vh] rounded-full bg-[radial-gradient(circle,rgba(173,172,167,0.04),transparent_70%)]" />
         </div>
 
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
@@ -118,18 +118,18 @@ export function Home() {
                 </video>
                 <div className="absolute inset-0 bg-gradient-to-t from-void/70 via-transparent to-void/20" />
                 <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full bg-void/60 px-3 py-1.5 text-xs text-bone backdrop-blur-md">
-                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-teal" />
+                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-silver" />
                   Now playing
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/25 bg-void/40 text-bone backdrop-blur-md transition duration-500 group-hover:scale-110 group-hover:border-teal group-hover:text-teal">
+                  <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/25 bg-void/40 text-bone backdrop-blur-md transition duration-500 group-hover:scale-110 group-hover:border-bone group-hover:text-bone">
                     <svg viewBox="0 0 24 24" className="ml-1 h-5 w-5" fill="currentColor">
                       <path d="M8 5.5v13a1 1 0 0 0 1.5.87l11-6.5a1 1 0 0 0 0-1.74l-11-6.5A1 1 0 0 0 8 5.5Z" />
                     </svg>
                   </span>
                 </div>
                 <div className="absolute inset-x-0 bottom-0 p-4 text-left">
-                  <p className="kicker text-teal">{heroProject.kicker}</p>
+                  <p className="kicker text-silver">{heroProject.kicker}</p>
                   <p className="font-display text-2xl italic text-bone">{heroProject.title}</p>
                 </div>
               </div>
@@ -149,7 +149,7 @@ export function Home() {
           {[...marquee, ...marquee].map((m, i) => (
             <span key={i} className="flex items-center whitespace-nowrap font-display text-2xl italic text-mute/50 sm:text-3xl">
               <span className="px-8">{m}</span>
-              <span className="text-teal/50">✳</span>
+              <span className="text-silver/50">✳</span>
             </span>
           ))}
         </div>
@@ -235,7 +235,7 @@ export function Home() {
             ].map((step, i) => (
               <Reveal key={step.n} delay={i * 70}>
                 <li className="group h-full bg-void p-7 transition-colors duration-500 hover:bg-film">
-                  <p className="text-xs tabular-nums text-teal">{step.n}</p>
+                  <p className="text-xs tabular-nums text-silver">{step.n}</p>
                   <h3 className="mt-4 font-display text-2xl italic text-bone">{step.t}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-mute">{step.d}</p>
                 </li>
@@ -262,7 +262,7 @@ export function Home() {
                     <p className="font-display text-2xl italic text-bone">{t.name}</p>
                     <p className="mt-1 text-sm text-mute">{t.role}</p>
                   </div>
-                  <span className="text-teal opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                  <span className="text-silver opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                     <ArrowUpRight className="h-5 w-5" />
                   </span>
                 </div>
@@ -312,7 +312,7 @@ export function Home() {
                           <XIcon className="h-3.5 w-3.5 text-bone/70" />
                         </span>
                         <span className="text-sm text-bone/80">{site.handle}</span>
-                        <span className="ml-auto inline-flex items-center gap-1 text-xs text-mute group-hover:text-teal">
+                        <span className="ml-auto inline-flex items-center gap-1 text-xs text-mute group-hover:text-bone">
                           View post <ArrowUpRight className="h-3 w-3" />
                         </span>
                       </a>
@@ -349,7 +349,7 @@ export function Home() {
                       <p className="text-xs text-mute">Headiee</p>
                     </div>
                   </div>
-                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-teal" />
+                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-bone" />
                 </a>
               </Reveal>
               <Reveal delay={140}>
@@ -368,7 +368,7 @@ export function Home() {
                       <p className="text-xs text-mute">iamHeadie</p>
                     </div>
                   </div>
-                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-teal" />
+                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-bone" />
                 </a>
               </Reveal>
               <Reveal delay={200}>
@@ -380,7 +380,7 @@ export function Home() {
                     <p className="font-display text-xl italic text-bone">Email</p>
                     <p className="text-xs text-mute">{site.email}</p>
                   </div>
-                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-teal" />
+                  <ArrowUpRight className="h-5 w-5 text-mute transition group-hover:text-bone" />
                 </a>
               </Reveal>
             </div>

@@ -45,7 +45,7 @@ export function ProjectPage() {
             Work
           </Link>
           <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
-            <span className="kicker text-teal">{project.kicker}</span>
+            <span className="kicker text-silver">{project.kicker}</span>
             <span className="text-faint">·</span>
             <span className="text-mute">{project.year}</span>
             <span className="text-faint">·</span>
@@ -79,7 +79,7 @@ export function ProjectPage() {
               />
               <div className="absolute inset-0 bg-void/20 transition group-hover:bg-void/40" />
               <div className="absolute inset-0 flex items-center justify-center">
-                <span className="flex h-20 w-20 items-center justify-center rounded-full border border-white/25 bg-void/40 text-bone backdrop-blur-md transition duration-500 group-hover:scale-110 group-hover:border-teal group-hover:text-teal">
+                <span className="flex h-20 w-20 items-center justify-center rounded-full border border-white/25 bg-void/40 text-bone backdrop-blur-md transition duration-500 group-hover:scale-110 group-hover:border-bone group-hover:text-bone">
                   <svg viewBox="0 0 24 24" className="ml-1 h-7 w-7" fill="currentColor">
                     <path d="M8 5.5v13a1 1 0 0 0 1.5.87l11-6.5a1 1 0 0 0 0-1.74l-11-6.5A1 1 0 0 0 8 5.5Z" />
                   </svg>

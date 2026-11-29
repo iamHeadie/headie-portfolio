@@ -37,10 +37,10 @@ export function ProjectCard({
   if (project.wip) {
     return (
       <div className="group relative flex min-h-[22rem] flex-col justify-between overflow-hidden rounded-md border border-dashed border-line/70 bg-film/40 p-6">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(42,168,157,0.08),transparent_60%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(226,226,226,0.05),transparent_60%)]" />
         <div className="relative flex items-center gap-2">
-          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-teal" />
-          <span className="kicker text-teal">In production</span>
+          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-silver" />
+          <span className="kicker text-silver">In production</span>
         </div>
         <div className="relative">
           <h3 className="font-display text-3xl italic text-bone/80">{project.title}</h3>
@@ -124,7 +124,7 @@ export function ProjectCard({
         className="flex flex-1 flex-col justify-between gap-3 p-5 sm:p-6"
       >
         <div>
-          <span className="kicker text-teal">{project.kicker}</span>
+          <span className="kicker text-silver">{project.kicker}</span>
           <h3 className="mt-1.5 font-display text-3xl italic leading-tight text-bone sm:text-4xl">
             {project.title}
           </h3>
@@ -143,7 +143,7 @@ export function ProjectCard({
         <button
           type="button"
           onClick={() => onPlay(project)}
-          className="absolute right-4 top-4 z-10 flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-void/60 text-bone backdrop-blur-md transition duration-300 hover:scale-105 hover:border-teal hover:text-teal"
+          className="absolute right-4 top-4 z-10 flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-void/60 text-bone backdrop-blur-md transition duration-300 hover:scale-105 hover:border-bone hover:text-bone"
           aria-label={`Play ${project.title}`}
         >
           <PlayGlyph className="ml-0.5 h-4 w-4" />
