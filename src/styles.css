@@ -1,16 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-void: #070708;
-  --color-ink: #0d0d0f;
-  --color-film: #141416;
-  --color-bone: #edeae4;
-  --color-mute: #928f88;
-  --color-faint: #56544f;
-  --color-line: #26262a;
-  --color-accent: #c4b5a0;
-  --color-teal: #2aa89d;
-  --color-ember: #c14a3c;
+  --color-void: #020202;
+  --color-ink: #0a0a0a;
+  --color-film: #111111;
+  --color-line: #262625;
+  --color-bone: #e2e2e2;
+  --color-accent: #cccbc6;
+  --color-silver: #adaca7;
+  --color-mute: #969590;
+  --color-faint: #7c7b76;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Outfit", system-ui, sans-serif;
   --text-hero: clamp(3rem, 7vw, 6rem);
@@ -39,7 +38,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: var(--color-teal); color: var(--color-void); }
+::selection { background: var(--color-bone); color: var(--color-void); }
 
 /* Film grain overlay */
 .grain {
@@ -68,7 +67,7 @@ body {
   left: 0;
   height: 2px;
   z-index: 70;
-  background: linear-gradient(90deg, var(--color-accent), var(--color-teal));
+  background: linear-gradient(90deg, var(--color-faint), var(--color-bone));
   transform-origin: 0 50%;
   will-change: transform;
 }

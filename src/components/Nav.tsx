@@ -51,7 +51,7 @@ export function Nav() {
           aria-label="Headie — home"
         >
           <span className="font-display text-2xl italic tracking-tight">{site.name}</span>
-          <span className="h-1.5 w-1.5 rounded-full bg-teal transition-transform duration-500 group-hover:scale-150" />
+          <span className="h-1.5 w-1.5 rounded-full bg-silver transition-transform duration-500 group-hover:scale-150" />
         </Link>
 
         <nav className="hidden items-center gap-9 md:flex">
